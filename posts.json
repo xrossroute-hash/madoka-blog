@@ -1,0 +1,66 @@
+[
+ {
+  "slug": "blog-ittaku-kaeritai",
+  "href": "/blog-ittaku-kaeritai.html",
+  "date": "2026-11-25",
+  "title": "「家に帰りたい」と言われたら、家族ができること",
+  "summary": "家に戻すか今のままかの二択ではなく、まず数時間の一時帰宅から。段取りと当日のコツをまとめました。",
+  "draft": null
+ },
+ {
+  "slug": "blog-tsuin-tsukisoi",
+  "href": "/blog-tsuin-tsukisoi.html",
+  "date": "2026-11-19",
+  "title": "親の通院に付き添えなくなってきたとき、家族が使える手段と相談先",
+  "summary": "罪悪感を抱え込まずに済む考え方、最初の相談先、通院の足を確保する手段をまとめました。",
+  "draft": null
+ },
+ {
+  "slug": "blog-taiin-kimatta-hi",
+  "href": "/blog-taiin-kimatta-hi.html",
+  "date": "2026-11-19",
+  "title": "退院が決まったと言われた日、家族が病院に聞いておきたいこと",
+  "summary": "まず誰に相談するか、介護保険が未申請ならどうするか、病院に聞く5つのこと。MSWの視点で書きました。",
+  "draft": null
+ },
+ {
+  "slug": "p20261130-fukushi-taxi-ken",
+  "href": "/blog/p20261130-fukushi-taxi-ken.html",
+  "date": "2026-11-30",
+  "title": "タクシー代の助成、使っていますか？ 家族とケアマネが知っておきたい「福祉タクシー券」と移送費",
+  "summary": "通院のタクシー代は市町村の助成券や生活保護の移送費で軽くなることがある。制度の仕組みと確認先をMSW視点でまとめた。",
+  "draft": "2026-11-30_fukushi-taxi-ken.md"
+ },
+ {
+  "slug": "p20261205-tsuin-kaigohoken-chigai",
+  "href": "/blog/p20261205-tsuin-kaigohoken-chigai.html",
+  "date": "2026-12-05",
+  "title": "「介護保険でタクシーに乗れますか？」通院等乗降介助と、自費の福祉タクシーの違い",
+  "summary": "介護保険で使えるのは「通院等乗降介助」という訪問介護サービス。対象・できることが自費の福祉タクシーとは違う。ケアマネ視点で整理した。",
+  "draft": "2026-12-05_tsuin-kaigohoken-chigai.md"
+ },
+ {
+  "slug": "p20261208-sogei-tsutaeru-joho",
+  "href": "/blog/p20261208-sogei-tsutaeru-joho.html",
+  "date": "2026-12-08",
+  "title": "福祉タクシー・介護タクシーに送迎を頼む時、何を伝えればいい？ 当日がスムーズになる3つの情報",
+  "summary": "予約時に歩行状態・玄関まわり・当日の体調を伝えると当日の支援がスムーズになる。乗務員の資格要件も踏まえ、ケアマネ・MSW視点で整理した。",
+  "draft": "2026-12-08_sogei-tsutaeru-joho.md"
+ },
+ {
+  "slug": "p20261209-kaigotaxi-erabikata",
+  "href": "/blog/p20261209-kaigotaxi-erabikata.html",
+  "date": "2026-12-09",
+  "title": "良い介護タクシー・福祉タクシーの選び方：ケアマネジャーが見ている4つのポイント",
+  "summary": "Threadsに届いた現役ケアマネジャーの声から、介護タクシーを選ぶ基準を4つに整理。料金の明確さの実例も添えてMSW視点でまとめた。",
+  "draft": "2026-12-09_kaigotaxi-erabikata.md"
+ },
+ {
+  "slug": "p20261212-kogaku-ryoyohi",
+  "href": "/blog/p20261212-kogaku-ryoyohi.html",
+  "date": "2026-12-12",
+  "title": "入院費、どこまで払うのか不安なとき——2026年8月に変わった「高額療養費制度」を整理",
+  "summary": "入院や手術の医療費は「高額療養費制度」で月々の自己負担に上限がある。2026年8月に限度額と年間上限が変わった点をMSW視点で整理した。",
+  "draft": "2026-12-12_kogaku-ryoyohi.md"
+ }
+]
