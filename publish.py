@@ -7,6 +7,7 @@
 import datetime, json, os, pathlib, subprocess, sys, time, urllib.request
 sys.path.insert(0, os.path.expanduser("~/Apps"))
 from _notify_mac import notify_line
+import _claude_token  # noqa: F401  無人実行の認証
 R = pathlib.Path(__file__).parent
 sys.path.insert(0, str(R))
 import build
